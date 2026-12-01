@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	connectrpc.com/connect v1.21.1
 	github.com/dave/jennifer v1.7.1
-	github.com/go-jose/go-jose/v4 v4.1.6
+	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
@@ -15,11 +15,11 @@ require (
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
 	github.com/iancoleman/strcase v0.3.0
-	github.com/pomerium/enterprise-client-go v0.32.1-0.20261112182646-ed0703daf5d1
-	github.com/pomerium/pomerium v0.34.1-0.20261119225326-3d7b523df7da
-	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261119225326-3d7b523df7da
-	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261119225326-3d7b523df7da
-	github.com/pomerium/sdk-go v0.0.10-0.20261110022632-86aa3a97e480
+	github.com/pomerium/enterprise-client-go v0.32.1-0.20261201201439-09e9f6b11dee
+	github.com/pomerium/pomerium v0.34.1-0.20261201220836-30507046d4dc
+	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261201220836-30507046d4dc
+	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261201220836-30507046d4dc
+	github.com/pomerium/sdk-go v0.0.10-0.20261201201431-96516970d910
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.44.0
@@ -59,7 +59,6 @@ require (
 	github.com/envoyproxy/protoc-gen-validate v1.3.3 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
-	github.com/go-jose/go-jose/v3 v3.0.5 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-ole/go-ole v1.3.0 // indirect
@@ -117,7 +116,7 @@ require (
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
 	github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10 // indirect
-	github.com/pomerium/protoutil v0.0.0-20261106200515-d748e6f8aa21 // indirect
+	github.com/pomerium/protoutil v0.0.0-20261120034443-eb64080c8d9c // indirect
 	github.com/power-devops/perfstat v0.0.0-20260805114148-88456608a4f6 // indirect
 	github.com/shirou/gopsutil/v4 v4.26.10 // indirect
 	github.com/sirupsen/logrus v1.10.2 // indirect
