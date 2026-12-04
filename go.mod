@@ -15,11 +15,11 @@ require (
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
 	github.com/iancoleman/strcase v0.3.0
-	github.com/pomerium/enterprise-client-go v0.32.1-0.20261201201439-09e9f6b11dee
-	github.com/pomerium/pomerium v0.34.1-0.20261201220836-30507046d4dc
-	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261201220836-30507046d4dc
-	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261201220836-30507046d4dc
-	github.com/pomerium/sdk-go v0.0.10-0.20261201201431-96516970d910
+	github.com/pomerium/enterprise-client-go v0.32.1-0.20261203213817-d3007a1abe6c
+	github.com/pomerium/pomerium v0.34.1-0.20261204162345-204ada58b639
+	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261204162345-204ada58b639
+	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261204162345-204ada58b639
+	github.com/pomerium/sdk-go v0.0.10-0.20261203200436-fe275bda64f0
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.44.0
