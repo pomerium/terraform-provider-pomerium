@@ -15,15 +15,15 @@ require (
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
 	github.com/iancoleman/strcase v0.3.0
-	github.com/pomerium/enterprise-client-go v0.32.1-0.20261203213817-d3007a1abe6c
-	github.com/pomerium/pomerium v0.34.1-0.20261208194238-6bc6b75baacb
-	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261208194238-6bc6b75baacb
-	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261208194238-6bc6b75baacb
-	github.com/pomerium/sdk-go v0.0.10-0.20261208182110-e8612e837420
+	github.com/pomerium/enterprise-client-go v0.32.1-0.20261208232448-edd3a27b355d
+	github.com/pomerium/pomerium v0.34.1-0.20261208231115-e044a8f272a3
+	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261208231115-e044a8f272a3
+	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261208231115-e044a8f272a3
+	github.com/pomerium/sdk-go v0.0.10-0.20261208230807-cfe5e12383b1
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
-	golang.org/x/exp v0.0.0-20260908205506-85c1c2202aba
+	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e
 	google.golang.org/grpc v1.87.0-dev
 	google.golang.org/protobuf v1.36.12
 )
@@ -87,7 +87,7 @@ require (
 	github.com/hashicorp/terraform-svchost v0.2.1 // indirect
 	github.com/hashicorp/yamux v0.1.2 // indirect
 	github.com/jxskiss/base62 v1.1.0 // indirect
-	github.com/klauspost/compress v1.20.3 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.0 // indirect
 	github.com/libdns/libdns v1.1.1 // indirect
 	github.com/lufia/plan9stats v0.0.0-20260330125221-c963978e514e // indirect
@@ -141,15 +141,15 @@ require (
 	go.uber.org/zap v1.28.0 // indirect
 	go.uber.org/zap/exp v0.3.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.58.0 // indirect
-	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
-	golang.org/x/tools v0.51.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/tools v0.52.0 // indirect
 	google.golang.org/appengine v1.6.8 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261026165753-2ffab32bce7e // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261026165753-2ffab32bce7e // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261118221215-c8830f628b3f // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
