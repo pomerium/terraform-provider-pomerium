@@ -19,7 +19,7 @@ require (
 	github.com/pomerium/pomerium v0.34.1-0.20261218154939-99fddc37be14
 	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261218154939-99fddc37be14
 	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261218154939-99fddc37be14
-	github.com/pomerium/sdk-go v0.0.11-0.20261218032406-4819214f54b1
+	github.com/pomerium/sdk-go v0.0.11-0.20261218161109-e990dd3dbe6f
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
