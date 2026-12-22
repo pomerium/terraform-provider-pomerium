@@ -727,6 +727,10 @@ var SettingsResourceSchema = schema.Schema{
 			Optional:    true,
 			Description: "Proxy log level",
 		},
+		"reject_path_semicolons": schema.BoolAttribute{
+			Optional:    true,
+			Description: "Reject requests whose URL path contains a semicolon (\";\"), literal or percent-encoded (\"%3B\"), with a 400 status. If unset, the Pomerium default is used.",
+		},
 		"request_params": schema.MapAttribute{
 			ElementType: types.StringType,
 			Optional:    true,

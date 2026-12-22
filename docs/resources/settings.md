@@ -125,6 +125,7 @@ The settings are global object.
 - `path_with_escaped_slashes_actions` (String) Path with escaled slashes action.
 - `primary_color` (String) A hex code that determines the primary color for the Enterprise Console and Route Error Details pages.
 - `proxy_log_level` (String) Proxy log level
+- `reject_path_semicolons` (Boolean) Reject requests whose URL path contains a semicolon (";"), literal or percent-encoded ("%3B"), with a 400 status. If unset, the Pomerium default is used.
 - `request_params` (Map of String) The identity provider parameters you want to include as part of a sign-in request using the OAuth 2.0 code flow.
 - `scopes` (Set of String) Scopes
 - `secondary_color` (String) A hex code that determines the secondary color for the Enterprise Console and Route Error Details pages.

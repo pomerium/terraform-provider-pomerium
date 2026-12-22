@@ -347,6 +347,7 @@ func TestModelToAPI(t *testing.T) {
 				PassIdentityHeaders:         types.BoolValue(true),
 				PrimaryColor:                types.StringValue("#000000"),
 				ProxyLogLevel:               types.StringValue("debug"),
+				RejectPathSemicolons:        types.BoolValue(false),
 				RequestParams:               types.MapValueMust(types.StringType, map[string]attr.Value{"param1": types.StringValue("value1")}),
 				Scopes:                      types.SetValueMust(types.StringType, []attr.Value{types.StringValue("openid"), types.StringValue("profile")}),
 				SecondaryColor:              types.StringValue("#FFFFFF"),
@@ -409,6 +410,7 @@ func TestModelToAPI(t *testing.T) {
 			assert.Equal(t, proto.String(provider.OriginatorID), result.OriginatorId)
 			assert.Equal(t, new(true), result.PassIdentityHeaders)
 			assert.Equal(t, new("#000000"), result.PrimaryColor)
+			assert.Equal(t, new(false), result.RejectPathSemicolons)
 			assert.Equal(t, new("debug"), result.ProxyLogLevel)
 			assert.Equal(t, map[string]string{"param1": "value1"}, result.RequestParams)
 			assert.ElementsMatch(t, []string{"openid", "profile"}, result.Scopes)

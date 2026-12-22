@@ -470,6 +470,7 @@ func TestAPIToModel(t *testing.T) {
 				PassIdentityHeaders:                types.BoolNull(),
 				PrimaryColor:                       types.StringNull(),
 				ProxyLogLevel:                      types.StringNull(),
+				RejectPathSemicolons:               types.BoolNull(),
 				RequestParams:                      types.MapNull(types.StringType),
 				Scopes:                             types.SetNull(types.StringType),
 				SecondaryColor:                     types.StringNull(),
@@ -550,6 +551,7 @@ func TestAPIToModel(t *testing.T) {
 				PassIdentityHeaders:                new(true),
 				PrimaryColor:                       new("#000000"),
 				ProxyLogLevel:                      new("debug"),
+				RejectPathSemicolons:               new(false),
 				RequestParams:                      map[string]string{"param1": "value1"},
 				Scopes:                             []string{"openid", "profile"},
 				SecondaryColor:                     new("#FFFFFF"),
@@ -620,6 +622,7 @@ func TestAPIToModel(t *testing.T) {
 			}), result.OIDCBridge)
 			assert.Equal(t, types.BoolValue(true), result.PassIdentityHeaders)
 			assert.Equal(t, types.StringValue("#000000"), result.PrimaryColor)
+			assert.Equal(t, types.BoolValue(false), result.RejectPathSemicolons)
 			assert.Equal(t, types.StringValue("debug"), result.ProxyLogLevel)
 			assert.Equal(t, types.MapValueMust(types.StringType, map[string]attr.Value{"param1": types.StringValue("value1")}), result.RequestParams)
 			assert.Equal(t, types.SetValueMust(types.StringType, []attr.Value{types.StringValue("openid"), types.StringValue("profile")}), result.Scopes)

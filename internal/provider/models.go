@@ -264,6 +264,7 @@ type SettingsModel struct {
 	PathWithEscapedSlashesAction                      types.String         `tfsdk:"path_with_escaped_slashes_actions"`
 	PrimaryColor                                      types.String         `tfsdk:"primary_color"`
 	ProxyLogLevel                                     types.String         `tfsdk:"proxy_log_level"`
+	RejectPathSemicolons                              types.Bool           `tfsdk:"reject_path_semicolons"`
 	RequestParams                                     types.Map            `tfsdk:"request_params"`
 	Scopes                                            types.Set            `tfsdk:"scopes"`
 	SecondaryColor                                    types.String         `tfsdk:"secondary_color"`

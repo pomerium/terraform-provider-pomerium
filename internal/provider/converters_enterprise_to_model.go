@@ -562,6 +562,7 @@ func (c *EnterpriseToModelConverter) Settings(src *enterprise.Settings, namespac
 		PathWithEscapedSlashesAction:       c.PathWithEscapedSlashesAction(src.PathWithEscapedSlashesAction),
 		PrimaryColor:                       types.StringPointerValue(src.PrimaryColor),
 		ProxyLogLevel:                      types.StringPointerValue(src.ProxyLogLevel),
+		RejectPathSemicolons:               types.BoolPointerValue(src.RejectPathSemicolons),
 		RequestParams:                      FromStringMap(src.RequestParams),
 		Scopes:                             FromStringSliceToSet(src.Scopes),
 		SecondaryColor:                     types.StringPointerValue(src.SecondaryColor),
