@@ -796,6 +796,7 @@ func (c *ModelToAPIConverter) Settings(src SettingsModel) *configpb.Settings {
 		ProgrammaticRedirectDomainWhitelist: nil, // not supported
 		ProxyLogLevel:                       c.NullableString(src.ProxyLogLevel),
 		ReadonlyConsoleAudiences:            nil, // not supported
+		RejectPathSemicolons:                c.NullableBool(src.RejectPathSemicolons),
 		RequestParams:                       c.StringMap(path.Root("request_params"), src.RequestParams),
 		RuntimeFlags:                        nil, // not supported
 		Scopes:                              c.StringSliceFromSet(path.Root("scopes"), src.Scopes),

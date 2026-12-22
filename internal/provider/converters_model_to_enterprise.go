@@ -694,6 +694,7 @@ func (c *ModelToEnterpriseConverter) Settings(src SettingsModel) *enterprise.Set
 		PrimaryColor:                       c.NullableString(src.PrimaryColor),
 		ProxyLogLevel:                      c.NullableString(src.ProxyLogLevel),
 		ReadonlyConsoleAudiences:           nil, // not supported
+		RejectPathSemicolons:               c.NullableBool(src.RejectPathSemicolons),
 		RequestParams:                      c.StringMap(path.Root("request_params"), src.RequestParams),
 		Scopes:                             c.StringSliceFromSet(path.Root("scopes"), src.Scopes),
 		SecondaryColor:                     c.NullableString(src.SecondaryColor),

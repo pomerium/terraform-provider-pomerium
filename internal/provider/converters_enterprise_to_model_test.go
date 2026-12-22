@@ -233,6 +233,15 @@ func TestEnterpriseToModelConverter(t *testing.T) {
 				t.Errorf("unexpected difference: %s", diff)
 			}
 		})
+		t.Run("RejectPathSemicolons", func(t *testing.T) {
+			t.Parallel()
+			for _, value := range []*bool{nil, new(false), new(true)} {
+				var diagnostics diag.Diagnostics
+				actual := provider.NewEnterpriseToModelConverter(&diagnostics).Settings(&pb.Settings{RejectPathSemicolons: value}, nil)
+				assert.Empty(t, diagnostics)
+				assert.Equal(t, types.BoolPointerValue(value), actual.RejectPathSemicolons)
+			}
+		})
 		t.Run("IdentityProviders", func(t *testing.T) {
 			t.Parallel()
 			var diagnostics diag.Diagnostics
