@@ -129,7 +129,7 @@ func (c *EnterpriseToModelConverter) HealthCheck(src *enterprise.HealthCheck) ty
 			"path":               types.StringValue(httpHc.Path),
 			"expected_statuses":  expectedStatuses,
 			"retriable_statuses": retriableStatuses,
-			"codec_client_type":  types.StringValue(httpHc.CodecClientType.String()),
+			"codec_client_type":  c.CodecClientType(httpHc.CodecClientType.Enum()),
 		}
 
 		httpHealthCheck, _ := types.ObjectValue(HTTPHealthCheckObjectType().AttrTypes, httpAttrs)

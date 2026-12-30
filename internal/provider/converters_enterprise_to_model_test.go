@@ -318,3 +318,28 @@ func TestEnterpriseToModelConverter(t *testing.T) {
 		}
 	})
 }
+
+func TestEnterpriseHealthCheckCodecClientType(t *testing.T) {
+	t.Parallel()
+
+	var diagnostics diag.Diagnostics
+	c := provider.NewEnterpriseToModelConverter(&diagnostics)
+	assert.True(t, c.HealthCheck(nil).IsNull())
+
+	for _, tc := range []struct {
+		codec pb.CodecClientType
+		want  string
+	}{
+		{pb.CodecClientType_HTTP1, "http1"},
+		{pb.CodecClientType_HTTP2, "http2"},
+		{pb.CodecClientType_HTTP3, "http3"},
+	} {
+		got := c.HealthCheck(&pb.HealthCheck{
+			HealthChecker: &pb.HealthCheck_HttpHealthCheck_{
+				HttpHealthCheck: &pb.HealthCheck_HttpHealthCheck{CodecClientType: tc.codec},
+			},
+		})
+		httpCheck := got.Attributes()["http_health_check"].(types.Object)
+		assert.Equal(t, types.StringValue(tc.want), httpCheck.Attributes()["codec_client_type"])
+	}
+}
