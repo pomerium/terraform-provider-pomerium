@@ -10,7 +10,7 @@ jobs:
     steps:
       - name: Create CI token
         id: ci-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ secrets.POMERIUM_CI_APP_CLIENT_ID }}
           private-key: ${{ secrets.POMERIUM_CI_APP_PRIVATE_KEY }}
@@ -33,7 +33,7 @@ jobs:
 
       - name: Create CI write token
         id: ci-write-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ secrets.POMERIUM_CI_APP_CLIENT_ID }}
           private-key: ${{ secrets.POMERIUM_CI_APP_PRIVATE_KEY }}
@@ -41,7 +41,7 @@ jobs:
           permission-workflows: write
 
       - name: Commit
-        uses: devops-infra/action-commit-push@f066ea8e19660de57d3d3a4a0b9d294ea2612e20 # v1.5.0
+        uses: devops-infra/action-commit-push@78106b1da751a2b2e4c09d2477c08edfb34cd206 # v1.5.2
         with:
           github_token: ${{ steps.ci-write-token.outputs.token }}
           commit_message: "dependabot: generate"
