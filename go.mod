@@ -15,10 +15,10 @@ require (
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
 	github.com/iancoleman/strcase v0.3.0
-	github.com/pomerium/enterprise-client-go v0.32.1-0.20261222162642-b4c022d9fd57
-	github.com/pomerium/pomerium v0.34.1-0.20261223162321-8954c84ed956
-	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261223162453-842281f2b5a9
-	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261223162510-6fff45181cec
+	github.com/pomerium/enterprise-client-go v0.32.1-0.20261230152848-9f44cd61cf39
+	github.com/pomerium/pomerium v0.34.1-0.20270101163425-8e166837e5c0
+	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20270101163425-8e166837e5c0
+	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20270101163425-8e166837e5c0
 	github.com/pomerium/sdk-go v0.0.11-0.20261222144830-fb7c5713a371
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
@@ -56,7 +56,7 @@ require (
 	github.com/docker/go-units v0.5.0 // indirect
 	github.com/ebitengine/purego v0.12.0-alpha.1.0.20261015130536-d456b1bb95e8 // indirect
 	github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261014170222-9c4befd3c419 // indirect
-	github.com/envoyproxy/protoc-gen-validate v1.3.3 // indirect
+	github.com/envoyproxy/protoc-gen-validate v1.3.4 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
@@ -150,6 +150,6 @@ require (
 	golang.org/x/tools v0.53.0 // indirect
 	google.golang.org/appengine v1.6.8 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
